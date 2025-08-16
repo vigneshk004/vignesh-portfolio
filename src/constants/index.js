@@ -29,10 +29,10 @@ const words = [
 ];
 
 const counterItems = [
-  { value: 15, suffix: "+", label: "Years of Experience" },
-  { value: 200, suffix: "+", label: "Satisfied Clients" },
-  { value: 108, suffix: "+", label: "Completed Projects" },
-  { value: 90, suffix: "%", label: "Client Retention Rate" },
+  { value: 14, suffix: "+", label: "Full-Stack Projects Built" },
+  { value: 7, suffix: "+", label: "Technologies Mastered" },
+  { value: 7, suffix: "+", label: "DevOps Tools Used" },
+  { value: 1, suffix: "", label: "Internship Completed" },
 ];
 
 const logoIconsList = [
@@ -146,42 +146,46 @@ const techStackIcons = [
 ];
 
 const expCards = [
+
   {
-    review: "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
-    imgPath: "/images/exp1.png",
-    logoPath: "/images/logo1.png",
-    title: "Frontend Developer",
-    date: "January 2023 - Present",
+    review: "Vignesh Kumar brought a strong work ethic and adaptability to our team. His attention to detail and contribution to our website development process helped us build a more polished and responsive platform.",
+    imgPath: "/images/exp1.png", // Optional: change to your Freshiance-related image if you have one
+    // logoPath: "/images/logo1.png", // Optional: add Freshiance logo if available
+    title: "Web Developer Intern",
+    date: "July 2024 – September 2024",
     responsibilities: [
-      "Developed and maintained user-facing features for the Hostinger website.",
-      "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-      "Optimized web applications for maximum speed and scalability.",
+      "Helped build the official Freshiance website from scratch using modern development practices.",
+      "Collaborated with team members to manage and deploy different versions of the site.",
+      "Ensured responsiveness and compatibility across different devices and browsers.",
     ],
-  },
+  }
+  ,
+
   {
-    review: "Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-    imgPath: "/images/exp2.png",
-    logoPath: "/images/logo2.png",
-    title: "Full Stack Developer",
-    date: "June 2020 - December 2023",
+    review: "BuyKart is a fully functional e-commerce platform I developed to simulate a real-world online shopping experience. The project features user authentication, dynamic product listings, a seller dashboard, shopping cart integration, and secure payments using PayPal. It helped me strengthen my full-stack development skills and understand the complete lifecycle of a scalable web application.",
+    imgPath: "/images/exp1.png", // Replace with a real screenshot if available
+    logoPath: "/images/logo1.png", // Optional: use a BuyKart-style logo or shopping icon
+    title: "Full Stack Developer – BuyKart",
+    date: "January 2024 – March 2024",
     responsibilities: [
-      "Led the development of Docker's web applications, focusing on scalability.",
-      "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-      "Contributed to open-source projects that were used with the Docker ecosystem.",
+      "Designed and built a complete e-commerce platform with React, Node.js, Express, and MongoDB.",
+      "Implemented features like product catalog, shopping cart, checkout process, and seller dashboard.",
+      "Integrated PayPal payment gateway and ensured responsive UI across devices.",
     ],
-  },
-  {
-    review: "Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
-    imgPath: "/images/exp3.png",
-    logoPath: "/images/logo3.png",
-    title: "React Native Developer",
-    date: "March 2019 - May 2020",
+  }
+  , {
+    review: "Digital Omega is a blockchain-backed crowdfunding platform I built to explore decentralized finance in real-world applications. It allows startups to list campaigns and investors to support them using cryptocurrency. The project features secure backend logic, dynamic startup profiles, an admin review system, and a clean UI for investor interaction. It deepened my understanding of  full-stack integration.",
+    imgPath: "/images/exp2.png", // Optional: replace with a Digital Omega screenshot
+    logoPath: "/images/logo2.png", // Optional: use a crypto or DeFi-related icon
+    title: "Full Stack Developer – Digital Omega",
+    date: "March 2024 – May 2024",
     responsibilities: [
-      "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-      "Improved app performance and user experience through code optimization and testing.",
-      "Coordinated with the product team to implement features based on feedback.",
+      "Developed a decentralized crowdfunding platform using React, Node.js, and MongoDB.",
+      "Built dynamic campaign pages for startups and integrated an admin dashboard for campaign approval.",
+      "Implemented cryptocurrency support.",
     ],
-  },
+  }
+  ,
 ];
 
 const expLogos = [
@@ -198,51 +202,51 @@ const expLogos = [
     imgPath: "/images/logo3.png",
   },
 ];
-
 const testimonials = [
   {
-    name: "Esther Howard",
-    mentions: "@estherhoward",
+    name: "Freshiance Internship",
+    mentions: "Web Development | 2024",
     review:
-      "I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
-    imgPath: "/images/client1.png",
+      "At Freshiance, I contributed to the full development cycle of their website. I collaborated with the team to ensure cross-browser compatibility, responsive layouts, and version control across deployments.",
+    imgPath: "",
   },
   {
-    name: "Wade Warren",
-    mentions: "@wadewarren",
+    name: "BuyKart Project",
+    mentions: "E-Commerce | Full Stack",
     review:
-      "Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
-    imgPath: "/images/client3.png",
+      "BuyKart was my take on building a scalable online store from scratch. I integrated product management, a shopping cart, PayPal checkout, and built a seller dashboard using the MERN stack.",
+    imgPath: "",
   },
   {
-    name: "Guy Hawkins",
-    mentions: "@guyhawkins",
+    name: "Digital Omega",
+    mentions: "Blockchain | Web3",
     review:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    imgPath: "/images/client2.png",
+      "Digital Omega allowed me to dive into blockchain development. I created a decentralized crowdfunding platform with crypto payments, startup listing flows, and an admin approval system.",
+    imgPath: "",
   },
   {
-    name: "Marvin McKinney",
-    mentions: "@marvinmckinney",
+    name: "Bookstore App",
+    mentions: "CRUD Platform | MongoDB",
     review:
-      "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
-    imgPath: "/images/client5.png",
+      "This full-stack app helped me sharpen my skills in CRUD logic, API routing, and clean UI implementation. It includes add, edit, update, and delete features for a full book inventory system.",
+    imgPath: "",
   },
   {
-    name: "Floyd Miles",
-    mentions: "@floydmiles",
+    name: "Portfolio Site (3D)",
+    mentions: "Three.js | React | GSAP",
     review:
-      "Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!",
-    imgPath: "/images/client4.png",
+      "This portfolio site showcases my skills with 3D graphics and motion design. It features scroll-triggered animations, responsive design, and a modular component architecture using React.",
+    imgPath: "",
   },
   {
-    name: "Albert Flores",
-    mentions: "@albertflores",
+    name: "DevOps Practice",
+    mentions: "Docker | Kubernetes | AWS",
     review:
-      "Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
-    imgPath: "/images/client6.png",
+      "Through hands-on practice, I’ve containerized full-stack apps with Docker, deployed on AWS, and orchestrated environments using Kubernetes. It strengthened my backend deployment workflow.",
+    imgPath: "",
   },
 ];
+
 
 const socialImgs = [
   {
